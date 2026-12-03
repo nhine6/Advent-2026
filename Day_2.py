@@ -1,8 +1,5 @@
 INPUT = open("input_2.txt", "r").read().strip()
 
-
-basic = ["r", "o", "y", "g", "b", "v"]
-
 def test2a():
     test_script = [["roygbv", 11], ["vbgyor", 30], ["vvvvvv", 35]]
     for test in test_script:
